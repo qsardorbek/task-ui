@@ -4,3 +4,29 @@ requirements.txt;
 __pycache__
 .*
 __*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env.*
+!.env.example
+
+# Local data and logs
+*.db
+*.sqlite3
+*.log
+
+# Editors / OS
+.idea/
+.vscode/
+*.save
+.DS_Store
+Thumbs.db
